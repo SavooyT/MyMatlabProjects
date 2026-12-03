@@ -27,9 +27,18 @@ payload:
   - IP-CIDR6,2002::/16           # 6to4
   - IP-CIDR6,64:ff9b::/96        # IPv4/IPv6 翻译 (IPv4/IPv6 mapping)
   - IP-CIDR6,ff00::/8            # multicast
+
+# ipv4的DNS
+  - IP-CIDR,223.5.5.5/32,no-resolve
+  - IP-CIDR,223.5.5.5/32,no-resolve
+  - IP-CIDR,119.29.29.29/32,no-resolve 
+
+# 域名类的DNS
+  - DOMAIN-SUFFIX,dns.alidns.com
+  - DOMAIN-SUFFIX,doh.pub
+  - DOMAIN-SUFFIX,dot.pub
   
-  # 其他直连
-  - DOMAIN-SUFFIX,cn
+# 其他直连  
   - DOMAIN-KEYWORD,cctv
   - DOMAIN-KEYWORD,cntv
   - DOMAIN-KEYWORD,chinalive
@@ -205,3 +214,6 @@ payload:
   - DOMAIN-SUFFIX,fx678.com
   - DOMAIN-SUFFIX,hqchip.com
   - DOMAIN-SUFFIX,hqew.com
+  - DOMAIN-SUFFIX,360.net
+  - DOMAIN-SUFFIX,caixin.com
+  - DOMAIN-SUFFIX,cn
