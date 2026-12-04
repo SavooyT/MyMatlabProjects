@@ -1,4 +1,6 @@
 payload:
+
+# 直接丢弃的域名或者ip
   - DOMAIN-SUFFIX,gjfzpt.cn
   - DOMAIN-SUFFIX,szbdyd.com
   - DOMAIN-SUFFIX,bsccdn.net
@@ -34,11 +36,10 @@ payload:
   - DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
   - DOMAIN-SUFFIX,google-analytics.com
   - DOMAIN-SUFFIX,doubleclick.net
-
-  - DOMAIN,analytics.google.com
-  - DOMAIN,hw-edge.biliapi.net
-  - DOMAIN,hw-edge.biliapi.net
-  - DOMAIN,ali-edge.biliapi.net
+  - DOMAIN-SUFFIX,analytics.google.com
+  - DOMAIN-SUFFIX,hw-edge.biliapi.net
+  - DOMAIN-SUFFIX,hw-edge.biliapi.net
+  - DOMAIN-SUFFIX,ali-edge.biliapi.net
   - IP-CIDR,180.163.29.123/32,no-resolve
   - IP-CIDR,180.163.31.171/32,no-resolve
   - IP-CIDR,101.91.135.34/32,no-resolve
